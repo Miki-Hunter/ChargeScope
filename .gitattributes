@@ -1,0 +1,6 @@
+* text=auto
+*.cmd text eol=crlf
+*.dbc binary
+*.blf binary
+*.png binary
+*.ico binary

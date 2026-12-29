@@ -1,0 +1,36 @@
+# 本机环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# 构建、离线校验、历史归档和示例输出
+/.cs-*/
+/build/
+/dist/
+/dist-*/
+/release/
+/output/
+*.spec
+*.exe
+*.zip
+*.whl
+
+# 本地只读输入、采集日志及报表
+*.dbc
+!27930_2024_MIX_V2.dbc
+*.pdf
+*.blf
+!演示流程.blf
+*.asc
+*.trc
+*.log
+*.csv
+*.xlsx
